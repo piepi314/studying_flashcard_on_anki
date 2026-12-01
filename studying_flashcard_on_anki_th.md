@@ -17,8 +17,8 @@ Anki ใน PC (Windows/macOS/Linux) และ Android สามารถใช�
 หลังจากดาวน์โหลดและติดตั้ง Anki เรียบร้อยแล้ว เมื่อเปิดแอปขึ้นมาจะมีแค่ deck `Default` ซึ่งยังไม่มีข้อมูลอะไร ต้อง import deck ที่มีข้อมูลก่อนจึงจะสามารถใช้งาน flashcard ได้
 ![รูป Anki เมื่อเปิดขึ้นครั้งแรกหลังจากการติดตั้ง](./image/anki_first.png)
 ในการสาธิตนี้จะใช้ deck [Let's Learn Mandarin - Book 5 (คลิกเพื่อดาวน์โหลด)](https://drive.google.com/uc?export=download&id=1zb5hw5n_ElKeoFjs2mKTYQYEPJcAmct2) เพื่อนำมา import การ import ทำได้โดยการกดปุ่ม `Import File`
-![รุปปุ่ม import file Anki ](anki_import_file.png)จากนั้นเลือกไฟล์ที่ต้องการ (ในที่นี้คือ `Let's Learn Mandarin - Book 5.apkg`) ที่ได้ดาวน์โหลดมา
-![รูปเลือกไฟล์เพื่อ import deck](finder_select_file.png)
+![รุปปุ่ม import file Anki](./image/anki_import_file.png)จากนั้นเลือกไฟล์ที่ต้องการ (ในที่นี้คือ `Let's Learn Mandarin - Book 5.apkg`) ที่ได้ดาวน์โหลดมา
+![รูปเลือกไฟล์เพื่อ import deck](./image/finder_select_file.png)
 เมื่อเลือกไฟล์แล้วกด `Import`
 ![รูป import deck Anki](./image/anki_import_deck.png)
 จะได้หน้า `Overview` ขึ้นมา สามารถกดปิดไปได้เลย
