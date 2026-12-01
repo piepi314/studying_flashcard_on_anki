@@ -16,7 +16,7 @@ No account is required to use the application. However, signing up an account al
 ### Importing a Deck (demo on macOS)
 After downloading and installing Anki, when opening the app, only the `Default` deck will be displayed, which contains no data. Importing a deck with data is needed to study the flashcards.
 ![Image of Anki opening for the first time after installation](./image/anki_first.png)
-The [Let's Learn Mandarin - Book 5 (Click to Download)](https://example.com) deck will be imported as a demonstration. Importing is done by pressing the `Import File` button.
+The [Let's Learn Mandarin - Book 5 (Click to Download)](https://drive.google.com/uc?export=download&id=1zb5hw5n_ElKeoFjs2mKTYQYEPJcAmct2) deck will be imported as a demonstration. Importing is done by pressing the `Import File` button.
 ![Image of the Anki import file button](./image/anki_import_file.png)Then select the desired file (in this case, `Let's Learn Mandarin - Book 5.apkg`) that had been downloaded.
 ![Image of selecting a file to import a deck](./image/finder_select_file.png)
 Once the file is selected, press `Import`.
