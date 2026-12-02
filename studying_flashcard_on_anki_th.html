@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <style>
+    :root {
+      /* Enables light-dark() to respond to system settings */
+      color-scheme: light dark;
+
+      /* Define both colors in one place: light-dark(light-value, dark-value) */
+      --bg-color: light-dark(#f8f9fa, #121212);
+      --container-bg: light-dark(#ffffff, #1e1e1e);
+      --text-color: light-dark(#1a1a1a, #f0f0f0);
+      --accent-color: light-dark(#0066cc, #66b2ff);
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: system-ui, sans-serif;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .container {
+      background-color: var(--container-bg);
+      padding: 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .container img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>การใช้งาน flashcard ผ่านแอปพลิเคชั่น Anki</title>
+</head>
+
+<body>
+  <div class='container'>
+    <p><a href="./index.html">English</a> | <strong>ภาษาไทย</strong></p>
+
+    <h1>การใช้งาน flashcard ผ่านแอปพลิเคชั่น Anki</h1>
+
+    <h2>รู้จัก Anki</h2>
+
+    <h3>Anki คืออะไร</h3>
+    <p>Anki คือแอปพลิเคชั่น flashcard ที่ใช้หลักการ spaced repitition ซึ่งเป็นระบบจัดตารางทบทวน flashcard ที่ช่วยให้จดจำได้ดียิ่งขึ้น</p>
+
+    <h3>Anki ใช้งานได้ฟรีหรือไม่ สามารถดาวน์โหลดได้ที่ไหน</h3>
+    <p>Anki ใน PC (Windows/macOS/Linux) และ Android สามารถใช้งานได้ฟรี ส่วนใน iOS เป็นแอปพลิเคชั่นเสียเงิน ราคา 999 บาท</p>
+
+    <h4>Link สำหรับดาวน์โหลด Anki</h4>
+    <ul>
+      <li><a href="https://apps.ankiweb.net/#downloads">PC</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.ichi2.anki">Android</a></li>
+      <li><a href="https://apps.apple.com/th/app/ankimobile-flashcards/id373493387">iOS</a></li>
+    </ul>
+    <p>นอกจากนี้ยังสามารถใช้งานบนเว็บไซต์ได้ที่ <a href="https://ankiweb.net">AnkiWeb</a> (บน iOS ก็สามารถใช้งานบนเว็บไซต์ผ่าน browser ได้) แต่จำเป็นสมัคร account และอัปโหลด deck ผ่านแอปพลิเคชั่นก่อน</p>
+
+    <h3>การใช้งาน Anki จำเป็นต้องสมัคร account หรือไม่</h3>
+    <p>ไม่จำเป็นต้องสมัครสมาชิกสำหรับการใช้งานแอปพลิเคชั่น แต่การสมัครสมาชิกจะทำให้สามารถข้อมูล sync กับอุปกรณ์เครื่องอื่นที่ log in ไว้ได้ ส่วนการใช้งานบนเว็บไซต์ (AnkiWeb) ต้องสมัครสมาชิก</p>
+
+    <h2>เริ่มต้นใช้งาน Anki</h2>
+
+    <h3>การ import deck (สาธิตผ่าน macOS)</h3>
+    <p>หลังจากดาวน์โหลดและติดตั้ง Anki เรียบร้อยแล้ว เมื่อเปิดแอปขึ้นมาจะมีแค่ deck <code>Default</code> ซึ่งยังไม่มีข้อมูลอะไร ต้อง import deck ที่มีข้อมูลก่อนจึงจะสามารถใช้งาน flashcard ได้</p>
+    <img src="./image/anki_first.png" alt="รูป Anki เมื่อเปิดขึ้นครั้งแรกหลังจากการติดตั้ง">
+
+    <p>ในการสาธิตนี้จะใช้ deck <a href="https://drive.google.com/uc?export=download&id=1zb5hw5n_ElKeoFjs2mKTYQYEPJcAmct2">Let's Learn Mandarin - Book 5 (คลิกเพื่อดาวน์โหลด)</a> เพื่อนำมา import การ import ทำได้โดยการกดปุ่ม <code>Import File</code></p>
+    <img src="./image/anki_import_file.png" alt="รุปปุ่ม import file Anki">
+    <p>จากนั้นเลือกไฟล์ที่ต้องการ (ในที่นี้คือ <code>Let's Learn Mandarin - Book 5.apkg</code>) ที่ได้ดาวน์โหลดมา</p>
+    <img src="./image/finder_select_file.png" alt="รูปเลือกไฟล์เพื่อ import deck">
+
+    <p>เมื่อเลือกไฟล์แล้วกด <code>Import</code></p>
+    <img src="./image/anki_import_deck.png" alt="รูป import deck Anki">
+
+    <p>จะได้หน้า <code>Overview</code> ขึ้นมา สามารถกดปิดไปได้เลย</p>
+    <img src="./image/anki_import_overview.png" alt="รูป overview หลังจาก import deck Anki">
+
+    <p>deck ที่ import มาเสร็จแล้วจะแสดงผลขึ้นมาแบบนี้ เนื่องจาก deck <code>Let's Learn Mandarin</code> เป็น deck
+      ที่แบ่งเป็น deck ย่อย แต่ในที่นี้มีเพียง <code>Book 5</code> การเข้าใช้งานจึงเลือก <code>Book 5</code> หากมี deck
+      ย่อยอื่นๆ เช่น <code>Book 1</code>, <code>Book 2</code>, <code>Book 3</code> ก็สามารถเลือกใช้งานเฉพาะ deck
+      ย่อยนั้นๆ
+      ได้ ส่วนถ้าอยากใช้งานแบบ deck ใหญ่ซึ่งได้รวม deck ย่อยๆ ทั้งหมด ก็สามารถเลือกใช้งาน deck ใหญ่
+      <code>Let's Learn Mandarin</code> ได้เช่นกัน
+    </p>
+    <img src="./image/anki_show_deck.png" alt="รูป Anki แสดง deck ที่ได้ import มาแล้ว">
+
+    <h3>เปิดระบบจัดตารางทบทวน FSRS</h3>
+    <p>Anki มี algorithm <strong>FSRS</strong> (Free Spaced Repetition Scheduler) ซึ่งช่วยในการจัดตารางการทบทวนแบบ spaced repetition ซึ่งช่วยให้สามารถจดจำได้ดีขึ้น FSRS ไม่ได้เปิดใช้งานมาให้ตั้งแต่แรก จึงแนะนำให้กดเปิด โดยขั้นตอนแรกให้กดรูปฟันเฟือง</p>
+    <img src="./image/anki_deck_gear.png" alt="รูปเลือกรูปฟันเฟือง Anki">
+
+    <p>จากนั้นจะมีตัวเลือกขึ้นมา ให้เลือก <code>Options</code></p>
+    <img src="./image/anki_gear_option.png" alt="รูปเลือก Options หลังจากกดปุ่มฟันเฟือง Anki">
+
+    <p>จะได้หน้าต่าง <code>Option</code> ขึ้นมา จากนั้นให้เลื่อนลงไปยังคำว่า <strong>FSRS</strong> แล้วกดเปิด จากนั้นให้กด <code>Save</code></p>
+    <img src="./image/anki_enable_fsrs.gif" alt="รูปเปิดใช้งาน FSRS Anki">
+
+    <p>FSRS มีระบบ <em>Optimize</em> ซึ่งช่วยปรับปรุงการทบทวนจากบันทึกการใช้งาน flashcard ที่ผ่านมา Anki ได้แนะนำให้กดปุ่ม
+      <code>Optimize Current Preset</code> ทุกๆ เดือน สามารถศึกษาเกี่ยวกับ FSRS เพิ่มเติมได้ที่ link นี้ <a
+        href="https://docs.ankiweb.net/faqs/frequently-asked-questions-about-fsrs">FAQ about FSRS</a> และ <a
+        href="https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm#fsrs">Algorithm used in Anki</a>
+    </p>
+
+    <h2>การทบทวน flashcard ใน Anki</h2>
+    <p>กดเลือก deck ที่ต้องการที่จะใช้งาน flashcard ในที่นี้คือ deck <code>Let's Learn Mandarin - Book 5</code></p>
+    <img src="./image/anki_select_deck.png" alt="รูปเลือก deck เพื่อนำมาใช้งาน flashcard Anki">
+
+    <p>จะได้หน้าต่างแสดงรายละเอียดการทบทวนของ deck ขึ้นมา ให้กด <code>Study Now</code></p>
+    <img src="./image/anki_review_summary.png" alt="รูปแสดงรายละเอียดการทบทวนของ deck Anki">
+
+    <p>เมื่อกด <code>Study Now</code> แล้วจะมี flashcard ขึ้นมา โครงสร้าง flashcard ใน Anki มีหลากหลายแบบ แต่ใน deck
+      <code>Let's Learn Mandarin 5 - Book 5</code> ที่ได้นำมาสาธิตนี้ ด้านหน้าของ flashcard
+      จะเป็นคำศัพท์ที่มีตัวอย่างการใช้งานในประโยค ซึ่งคำศัพท์จะทำตัวเน้นสีน้ำเงินไว้ เมื่อดูเสร็จแล้วให้กด
+      <code>Show Answer</code> หรือปุ่ม <code>Spacebar</code> บนคีย์บอร์ด flashcard จะพลิกไปด้านหลัง
+    </p>
+    <img src="./image/anki_card_front.png" alt="รูปแสดงด้านหน้าของ flashcard Anki">
+
+    <p>ใน deck นี้ โครงสร้างด้านหลังของ flashcard จะเป็นคำศัพท์ในรูปแบบอักษรจีน พินอิน ความหมายภาษาอังกฤษ
+      ตัวอย่างคำศัพท์ในประโยค ความหมายประโยคภาษาอังกฤษ ปุ่มเล่นเสียงคำศัพท์และประโยค เมื่อดู flashcard
+      เสร็จแล้วจะมีปุ่มให้กดบันทึกว่าจำได้หรือไม่ซึ่งมีทั้งหมด 4 ปุ่ม โดยแบ่งเป็นปุ่มจำไม่ได้ 1 ปุ่ม คือปุ่ม
+      <code>Again</code> สามารถใช้ปุ่มเลข <code>1</code> บนคีย์บอร์ดได้ ส่วนปุ่มจำได้จะมีทั้งหมด 3 ปุ่ม
+      แบ่งตามระดับการจำได้ ได้แก่ <code>Hard</code> (ปุ่มเลข <code>2</code> บนคีย์บอร์ด), <code>Good</code> (ปุ่มเลข
+      <code>3</code>, <code>Spacebar</code> หรือ <code>Enter</code> บนคีย์บอร์ด) และ <code>Easy</code> (ปุ่มเลข
+      <code>4</code> บนคีย์บอร์ด)
+    </p>
+    <p><strong>สำคัญมาก: ไม่ควรกดปุ่ม <code>Hard</code> หากจำไม่ได้ เพราะอาจทำให้การจัดตารางทบทวนไม่ถูกต้องได้
+        จึงแนะนำให้ใช้เพียงแค่ 2 ปุ่ม คือปุ่ม <code>Again</code> และ <code>Good</code>
+        สำหรับบันทึกว่าจำได้หรือไม่ก็เพียงพอแล้ว</strong></p>
+    <img src="./image/anki_card_back.png" alt="รูปแสดงด้านหลังของ flashcard Anki">
+
+    <p>เมื่อบันทึกเสร็จแล้วจะขึ้น flashcard ใบถัดไป สามารถทำตามขั้นตอนเดิมเพื่อทบทวน flashcard ได้เลย ค่าตั้งต้น Anki
+      จะแนะนำ flashcard ใบใหม่มาให้ 20 ใบต่อวัน หากต้องการเพิ่มหรือลดสามารถกดปุ่มฟันเฟือนของ deck เลือก
+      <code>Options</code> แล้วปรับจำนวนการแนะนำ flashcard ใหม่ตามต้องการได้
+    </p>
+
+    <h2>การใช้งานหลายเครื่องหรือการใช้งานบนเว็บ (ต้องสมัคร account)</h2>
+    <p>หากต้องการใช้งาน Anki บนอุปกรณ์หลายเครื่อง เช่น ใช้งานบนโทรศัพท์มือถือเวลาอยู่นอกบ้านหรืออยู่บนรถสาธารณะ
+      ร่วมกับใช้งานผ่าน PC เมื่ออยู่บ้าน ซึ่งจะช่วยทำให้การทบทวนสะดวกสามารถทำได้ทุกวัน
+      ใช้งานได้ในช่วงเวลาและสถานที่ต่างๆ
+      ได้อย่างยืดหยุ่น สามารถทำได้ด้วยการสมัคร account แล้วนำไป log in ในอุปกรณ์เครื่องที่ต้องการจะใช้งาน การสมัคร
+      account
+      สามารถสมัครได้ตาม link นี้ <a href="https://ankiweb.net/account/signup">Sign Up</a> หรือหากกดปุ่ม
+      <code>Sync</code>
+      จะมีหน้าต่างขึ้นมาให้ log in ก็สามารถกด link sign up ในนั้นได้เช่นกัน
+    </p>
+    <img src="./image/anki_sync.png" alt="รูปปุ่ม Sync Anki">
+
+    <p>เมื่อสมัคร account เสร็จแล้วให้ทำการ log in ระบบจะดำเนินการอัปโหลดข้อมูล ข้อมูลเหล่านี้จะ sync
+      ในอุปกรณ์เครื่องอื่นๆ หรือ <a href="https://ankiweb.net">AnkiWeb</a> ที่ log in ไว้ด้วย account เดียวกัน</p>
+    <p>การ sync ข้อมูลระหว่างอุปกรณ์สามารถทำได้ด้วยการกดปุ่ม <code>Sync</code> หรือเมื่อปิดแอปพลิเคชั่นใน PC จะมีการ
+      sync
+      อัตโนมัติ อย่างไรก็ตามแนะนำให้กด <code>Sync</code> ด้วยตนเองทุกครั้งหลักทบทวนเสร็จหรือหลัง import deck
+      เพื่อทำให้ข้อมูลในอุปกรณ์ต่างๆ เชื่อมต่อกันเป็นปัจจุบัน รวมถึงเมื่อเปิดแอปพลิเคชั่นในอุปกรณ์เครื่องอื่นก็ควรกด
+      <code>Sync</code> เพื่อดาวน์โหลดข้อมูลล่าสุดเช่นกัน
+    </p>
+    <img src="./image/anki_login.png" alt="รูปหน้า log in Anki">
+
+    <h2>แนะนำ deck สำหรับเรียนภาษาจีน</h2>
+    <p>AnkiWeb มีระบบ <a href="https://ankiweb.net/shared/decks">Anki Shared Deck</a> ซึ่งทำให้ผู้ใช้สามารถแชร์ deck
+      ที่ตัวเองทำกับผู้อื่นแล้วดาวน์โหลดไปใช้งานได้</p>
+    <p>shared deck สำหรับเรียนภาษาจีนที่มีคำศัพท์พร้อมตัวอย่างการใช้งานในประโยคส่วนใหญ่เป็น deck ที่ใช้ภาษาจีนตัวย่อ
+      ไม่ค่อยมี deck ที่ใช้ภาษาจีนตัวเต็มจีนตัวเต็มนัก แต่ก็สามารถใช้เรียนภาษาจีนได้เช่นกัน ใน shared deck มี deck
+      ที่ต้นฉบับเป็นภาษาจีนตัวย่อแต่ว่าสามารถเปลี่ยนเป็นจีนตัวเต็มได้ เช่น <a
+        href="https://ankiweb.net/shared/by-author/132435921">HSK (ระบบเก่า 2.0)</a> ส่วน deck <a
+        href="https://ankiweb.net/shared/by-author/801432412">HSK (ระบบใหม่ 3.0)</a> ณ ปัจจุบัน ยังไม่มี deck
+      ที่สามารถเปลี่ยนเป็นภาษาจีนตัวเต็มได้</p>
+
+    <h3>วิธีเปลี่ยนภาษาจีนตัวย่อเป็นภาษาจีนตัวเต็มใน deck HSK (ระบบเก่า 2.0)</h3>
+    <p>เมื่อ import deck <code>HSK (ระบบเก่า 2.0)</code> แล้วให้กดที่ชื่อ deck เพื่อเข้าหน้ารายละเอียดการทบทวน</p>
+    <img src="./image/anki_deck_hsk.png" alt="รูปกดชื่อ deck HSK Anki">
+    <p>จากนั้นให้กด <code>Browse</code></p>
+    <img src="./image/anki_deck_hsk_browse.png" alt="รูปกดปุ่ม Browse deck HSK (ระบบเก่า 2.0) Anki">
+    <p>เมื่อเข้าหน้า <em>Browse</em> มาแล้วให้กดปุ่ม <code>Cards...</code></p>
+    <img src="./image/anki_browse_card.png" alt="รูปกดปุ่ม Cards... ในหน้า Browse ของ deck HSK (ระบบเก่า 2.0) Anki">
+
+    <p>เมื่อเปิดหน้า <em>Card</em> ขึ้นมาให้แก้ไขข้อความจาก <code>Simplified</code> → <code>Traditional</code> และ
+      <code>SentenceSimplified</code> → <code>SentenceTraditional</code> เมื่อแก้แล้วจะได้ดังรูปนี้
+    </p>
+    <img src="./image/anki_card_template_front.png" alt="รูปแก้ไขข้อความ Front Template ในหน้า Card Anki">
+
+    <p>จากนั้นกดปุ่ม <code>Back Template</code> เพื่อพลิกไปด้านหลังและแก้ไขข้อความจาก จาก <code>Simplified</code> →
+      <code>Traditional</code> และ <code>SentenceSimplified</code> → <code>SentenceTraditional</code> เหมือนด้านหน้า
+      เสร็จแล้วจึงกด <code>Save</code> และปิดหน้าต่าง <em>Browse</em> ได้เลย
+      เท่านี้ก็เสร็จสิ้นแล้วสำหรับการเปลี่ยนภาษาจีนตัวย่อเป็นภาษาจีนตัวเต็มใน deck <code>HSK (ระบบเก่า 2.0)</code>
+      สามารถเริ่มการทบทวน deck นี้ได้ตามสะดวก
+    </p>
+    <img src="./image/anki_card_template_back.png" alt="รูปแก้ไขข้อความ Back Template ในหน้า Card Anki">
+  </div>
+</body>
+
+</html>

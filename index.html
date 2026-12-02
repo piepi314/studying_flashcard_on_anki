@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <style>
+    :root {
+      /* Enables light-dark() to respond to system settings */
+      color-scheme: light dark;
+
+      /* Define both colors in one place: light-dark(light-value, dark-value) */
+      --bg-color: light-dark(#f8f9fa, #121212);
+      --container-bg: light-dark(#ffffff, #1e1e1e);
+      --text-color: light-dark(#1a1a1a, #f0f0f0);
+      --accent-color: light-dark(#0066cc, #66b2ff);
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: system-ui, sans-serif;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .container {
+      background-color: var(--container-bg);
+      padding: 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .container img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studying flashcard on Anki</title>
+</head>
+
+<body>
+  <div class='container'>
+    <p><strong>English</strong> | <a href="./studying_flashcard_on_anki_th.html">ภาษาไทย</a></p>
+
+    <h1>Studying flashcard on Anki</h1>
+
+    <h2>Getting to know Anki</h2>
+
+    <h3>What is Anki?</h3>
+    <p>Anki is a flashcard application that uses the spaced repetition method, a flashcard review scheduling system that
+      helps improve memorization.</p>
+
+    <h3>Is Anki free to use? Where to download it?</h3>
+    <p>Anki is free to use on PC (Windows/macOS/Linux) and Android. The iOS version is a paid application, priced at 999
+      THB.</p>
+
+    <h4>Links to download Anki</h4>
+    <ul>
+      <li><a href="https://apps.ankiweb.net/#downloads">PC</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.ichi2.anki">Android</a></li>
+      <li><a href="https://apps.apple.com/th/app/ankimobile-flashcards/id373493387">iOS</a></li>
+    </ul>
+    <p>It can also be used on the website via <a href="https://ankiweb.net">AnkiWeb</a> (iOS users can also use it on
+      the
+      website via a browser), but signing up an account is required and a deck must be uploaded by an application before
+      using it on a website.</p>
+
+    <h3>Is an account required to use Anki?</h3>
+    <p>No account is required to use the application. However, signing up an account allows syncing data with other
+      logged-in devices with the same account. For use on the website (AnkiWeb), an account is required.</p>
+
+    <h2>Getting started with Anki</h2>
+
+    <h3>Importing a Deck (demo on macOS)</h3>
+    <p>After downloading and installing Anki, when opening the app, only the <code>Default</code> deck will be
+      displayed,
+      which contains no data. Importing a deck with data is needed to study the flashcards.</p>
+    <img src="./image/anki_first.png" alt="Image of Anki opening for the first time after installation">
+
+    <p>The <a href="https://drive.google.com/uc?export=download&id=1zb5hw5n_ElKeoFjs2mKTYQYEPJcAmct2">Let's Learn
+        Mandarin
+        - Book 5 (Click to Download)</a> deck will be imported as a demonstration. Importing is done by pressing the
+      <code>Import File</code> button.
+    </p>
+    <img src="./image/anki_import_file.png" alt="Image of the Anki import file button">
+    <p>Then select the desired file (in this case, <code>Let's Learn Mandarin - Book 5.apkg</code>) that had been
+      downloaded.</p>
+    <img src="./image/finder_select_file.png" alt="Image of selecting a file to import a deck">
+
+    <p>Once the file is selected, press <code>Import</code>.</p>
+    <img src="./image/anki_import_deck.png" alt="Image of importing an Anki deck">
+
+    <p>An <code>Overview</code> window will appear. This window could be closed.</p>
+    <img src="./image/anki_import_overview.png" alt="Image of overview after importing an Anki deck">
+
+    <p>The imported deck will be displayed like this. Since the <code>Let's Learn Mandarin</code> deck is divided into
+      sub-decks, but in this case there is only <code>Book 5</code>, so <code>Book 5</code> can only be selected to
+      study.
+      If there are other sub-decks such as <code>Book 1</code>, <code>Book 2</code>, <code>Book 3</code>, they can also
+      be
+      selected. However, the main deck which combines all sub-decks can also be selected by clicking the deck
+      <code>Let's Learn Mandarin</code> as well.
+    </p>
+    <img src="./image/anki_show_deck.png" alt="Show imported Anki deck">
+
+    <h3>Enabling FSRS Review Scheduling System</h3>
+    <p>Anki uses the <strong>FSRS</strong> (Free Spaced Repetition Scheduler) algorithm, which helps schedule spaced
+      repetition reviews, improving memorization. FSRS is not enabled by default, so it is recommended to enable it.
+      First, click the gear icon.</p>
+    <img src="./image/anki_deck_gear.png" alt="Image of selecting the Anki gear icon">
+    <p>Then, options will appear. Select <code>Options</code>.</p>
+    <img src="./image/anki_gear_option.png" alt="Image of selecting Options after clicking the gear icon">
+
+    <p>An <em>Option</em> window will appear. Scroll down to <strong>FSRS</strong> and click to enable it. Then click
+      <code>Save</code>.
+    </p>
+    <img src="./image/anki_enable_fsrs.gif" alt="Image of FSRS enabled in Anki">
+
+    <p>FSRS has an <em>Optimize</em> system that improves review from past flashcard reviewing records. Anki recommends
+      clicking the <code>Optimize Current Preset</code> button every month. Learn more about FSRS here: <a
+        href="https://docs.ankiweb.net/faqs/frequently-asked-questions-about-fsrs">FAQ about FSRS</a> and <a
+        href="https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm#fsrs">Algorithm used in Anki</a></p>
+
+    <h2>Reviewing flashcard in Anki</h2>
+    <p>Select the deck to study, for this example, <code>Let's Learn Mandarin - Book 5</code>.</p>
+    <img src="./image/anki_select_deck.png" alt="Image showing how to select a deck to use with Anki flashcards">
+
+    <p>A window displaying the deck review details will appear. Press <code>Study Now</code>.</p>
+    <img src="./image/anki_review_summary.png" alt="Image showing the Anki deck review details">
+
+    <p>After pressing <code>Study Now</code>, flashcards will appear. Anki flashcards have many kind of structures, but
+      in
+      the <code>Let's Learn Mandarin 5 - Book 5</code> deck demonstrated here, the front of the flashcard shows
+      vocabulary
+      words with example sentences. The words are highlighted in blue. After viewing, press <code>Show Answer</code> or
+      <code>Spacebar</code> key on the keyboard to flip the flashcard to the back.
+    </p>
+    <img src="./image/anki_card_front.png" alt="Image showing the front of an Anki flashcard">
+
+    <p>In this deck, the back of the flashcard displays the vocabulary in a Chinese character, a Pinyin, an English
+      meaning, an example sentence, and an English translation of the sentence, along with playback buttons for word and
+      sentence audio. After viewing the flashcard, select one of four buttons to record recall. If the word is
+      forgotten,
+      select <code>Again</code> (press <code>1</code> on a keyboard). If the word is recalled, choose one of three
+      retention levels: <code>Hard</code> (key <code>2</code>), <code>Good</code> (keys <code>3</code>,
+      <code>Spacebar</code>, or <code>Enter</code>), or <code>Easy</code> (key <code>4</code>).
+    </p>
+    <p><strong>Very important: Do not select <code>Hard</code> when a word cannot be recalled, as this may disrupt the
+        review schedule. Only <code>Again</code> and <code>Good</code> are recommended as it is already sufficient for
+        recording the reviews.</strong></p>
+    <img src="./image/anki_card_back.png" alt="Image showing the back of the Anki flashcard">
+
+    <p>After saving the review, the next flashcard appears and can be reviewed using the same steps. By default, Anki
+      presents 20 new flashcards daily. To modify this number, select the deck's gear icon, open <code>Options</code>,
+      and
+      adjust the daily new-card limit as needed.</p>
+
+    <h2>Using Anki across multiple devices or on website (account required)</h2>
+    <p>Syncing Anki across multiple devices such as a mobile phone during a commute and a desktop computer at home will
+      allow for flexible, convenient daily study. To enable syncing, create an AnkiWeb account and sign in on every
+      device. Register directly at <a href="https://ankiweb.net/account/signup">Sign Up</a>, or select <code>Sync</code>
+      in the app and follow the sign-up link inside the login window.</p>
+    <img src="./image/anki_sync.png" alt="Image of Anki Sync button">
+    <p>After account creation, sign in to upload deck data, which automatically syncs across <a
+        href="https://ankiweb.net/">AnkiWeb</a> and any device logged into the same account. While the PC app syncs
+      automatically on exit, pressing <code>Sync</code> manually after completing reviews, importing decks, or launching
+      the app on another device is recommended to ensure the latest data is always available.</p>
+    <img src="./image/anki_login.png" alt="Anki login page image">
+
+    <h2>Recommended decks for learning Mandarin</h2>
+    <p>AnkiWeb has a <a href="https://ankiweb.net/shared/decks">Anki Shared Deck</a> system that allows users to share
+      their created decks with others for download and study.</p>
+    <p>Shared decks for learning Mandarin that contain vocabulary with example sentences, are mostly decks that use
+      Simplified Chinese characters; there are not many decks that use Traditional Chinese characters. However, it can
+      also be useful to learn Mandarin. In shared decks, there are decks that originally use Simplified Chinese
+      characters, but can be changed to Traditional Chinese, such as <a
+        href="https://ankiweb.net/shared/by-author/132435921">HSK (Old System 2.0)</a>. As for the <a
+        href="https://ankiweb.net/shared/by-author/801432412">HSK (New System 3.0)</a> deck, there is currently no deck
+      available that can be switched to Traditional Chinese.</p>
+
+    <h3>How to change Simplified Chinese to Traditional Chinese in the HSK (Old System 2.0) deck</h3>
+    <p>After importing the <code>HSK (Old System 2.0)</code> deck, click on the deck name to go to the review details
+      page.</p>
+    <img src="./image/anki_deck_hsk.png" alt="Image of clicking the HSK Anki deck name">
+    <p>Then click <code>Browse</code>.</p>
+    <img src="./image/anki_deck_hsk_browse.png"
+      alt="Image of clicking the Browse button for the HSK (Old System 2.0) Anki deck">
+    <p>Once on the <em>Browse</em> page, click the <code>Cards...</code> button.</p>
+    <img src="./image/anki_browse_card.png"
+      alt="Image of clicking the Cards... button on the Browse page of the HSK (Old System 2.0) deck">
+
+    <p>When opening the <em>Card</em> page, edit the text from <code>Simplified</code> → <code>Traditional</code> and
+      <code>SentenceSimplified</code> → <code>SentenceTraditional</code>. After editing, it will look like this picture:
+    </p>
+    <img src="./image/anki_card_template_front.png" alt="Image of edited Front Template text on the Anki Card page">
+
+    <p>Then select the <code>Back Template</code> to flip to the back side and edit the text from
+      <code>Simplified</code>
+      → <code>Traditional</code> and <code>SentenceSimplified</code> → <code>SentenceTraditional</code>, just like the
+      front side. Once finished, press <code>Save</code> and close the <em>Browse</em> window. That is how to change
+      Simplified Chinese to Traditional Chinese in the <code>HSK (Old System 2.0)</code> deck. This deck is ready to
+      review at a convenient time.
+    </p>
+    <img src="./image/anki_card_template_back.png" alt="Image of edited Back Template text on the Anki Card page">
+  </div>
+</body>
+
+</html>
